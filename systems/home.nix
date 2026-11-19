@@ -91,6 +91,7 @@
     package = config.boot.kernelPackages.nvidiaPackages.stable;
   };
   programs.coolercontrol.enable = true;
+  programs.thunderbird.enable = true;
 
   # system packages
   environment.systemPackages = lib.mkMerge [
@@ -102,6 +103,9 @@
       beancount
       fava
       beanquery
+      zotero
+      teams-for-linux
+      poppler-utils
       # htop
     ])
   ];

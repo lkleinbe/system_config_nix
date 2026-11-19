@@ -147,7 +147,7 @@
     pciutils
     wl-clipboard
     obsidian
-    python313
+    python314
     # gnomeExtensions.dash-to-panel
     # gnomeExtensions.arc-menu
     zathura
