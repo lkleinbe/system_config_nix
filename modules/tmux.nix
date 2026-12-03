@@ -153,11 +153,11 @@ in
     '';
   };
 
-  environment.variables.NEW_TMUX_CMD = lib.mkDefault "";
+  environment.variables.NEW_TMUX_CMD = lib.mkDefault "true";
   #Automaticly go into tmux session
   programs.bash.interactiveShellInit = ''
     if [[ $- =~ i ]] && [[ -z "$TMUX" ]] && { [[ -n "$SSH_TTY" ]]||[[ "$TERM" == "alacritty" ]]; }; then
-    	tmux attach-session -t ssh_tmux || tmux new-session -s ssh_tmux "motd; exec $SHELL"
+      tmux attach-session -t ssh_tmux || tmux new-session -s ssh_tmux "$NEW_TMUX_CMD; exec $SHELL"
     fi
   '';
 }

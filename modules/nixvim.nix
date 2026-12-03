@@ -35,7 +35,6 @@
     ./nixvim_plugins/custom/plugins/luasnip.nix
     ./nixvim_plugins/custom/plugins/neogen.nix
     ./nixvim_plugins/custom/plugins/vimtex.nix
-    ./nixvim_plugins/custom/plugins/ltex.nix
     ./nixvim_plugins/custom/plugins/better-escape.nix
     ./nixvim_plugins/custom/plugins/auto-session.nix
     ./nixvim_plugins/custom/plugins/flash.nix
@@ -92,6 +91,7 @@
     #  For more options, you can see `:help option-list`
     # https://nix-community.github.io/nixvim/NeovimOptions/index.html?highlight=globals#opts
     opts = {
+      sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions";
       # Show line numbers
       number = true;
       # You can also add relative line numbers, to help with jumping.
@@ -272,6 +272,28 @@
           end
         '';
         options.desc = "Scroll page up (cursor-fixed)";
+      }
+      {
+        mode = [
+          "n"
+          "x"
+          "o"
+        ];
+        key = "ü";
+        action = "[";
+        options.remap = true;
+        options.desc = "German-layout [ prefix";
+      }
+      {
+        mode = [
+          "n"
+          "x"
+          "o"
+        ];
+        key = "+";
+        action = "]";
+        options.remap = true;
+        options.desc = "German-layout ] prefix";
       }
     ];
 

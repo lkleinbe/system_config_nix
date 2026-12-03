@@ -101,7 +101,7 @@
           installCargo = true;
           installRustc = true;
         };
-        ltex = {
+        ltex_plus = {
           enable = true;
           settings.ltex.language = "en-GB";
           settings.additionalRules.enablePickyRules = true;
