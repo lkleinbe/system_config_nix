@@ -11,7 +11,7 @@
     ../modules/dconf/dconf_desktop1.nix
   ];
   networking.hostName = "dumba-laptop";
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 
   # NOTE: Uncomment this if you want to use secure boot
   # lanzaboote will automatically enroll the keys
@@ -24,6 +24,7 @@
     autoGenerateKeys.enable = true;
     autoEnrollKeys.enable = true;
     autoEnrollKeys.autoReboot = true;
+    autoEnrollKeys.includeFirmwareBuiltinKeys = true;
   };
 
   #User Configuration
@@ -107,7 +108,7 @@
       adwaita-icon-theme
       usbutils
       libqalculate
-      zotero
+      # zotero TODO: reintroduce it once firefox 1.140 is fixed
       teams-for-linux
     ])
   ];

@@ -13,7 +13,7 @@
 
   ];
   networking.hostName = "kulli-home";
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 
   # NOTE: Uncomment this if you want to use secure boot
   # lanzaboote will automatically enroll the keys

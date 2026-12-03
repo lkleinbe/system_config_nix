@@ -13,7 +13,7 @@
     ../modules/nas_samba_client.nix
   ];
   networking.hostName = "dumba-home";
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 
   # NOTE: Uncomment this if you want to use secure boot
   # lanzaboote will automatically enroll the keys
@@ -68,12 +68,12 @@
       pkgs.gutenprint
     ];
   };
-  #TODO: i should not need this anymore
-  services.avahi = {
-    enable = true;
-    nssmdns4 = true;
-    openFirewall = true;
-  };
+  # #TODO: i should not need this anymore
+  # services.avahi = {
+  #   enable = true;
+  #   nssmdns4 = true;
+  #   openFirewall = true;
+  # };
   services.tailscale.enable = true;
 
   #scanning setup
