@@ -24,6 +24,7 @@
     autoGenerateKeys.enable = true;
     autoEnrollKeys.enable = true;
     autoEnrollKeys.autoReboot = true;
+    autoEnrollKeys.includeFirmwareBuiltinKeys = true;
   };
 
   #User Configuration

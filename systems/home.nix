@@ -26,6 +26,7 @@
     autoGenerateKeys.enable = true;
     autoEnrollKeys.enable = true;
     autoEnrollKeys.autoReboot = true;
+    autoEnrollKeys.includeFirmwareBuiltinKeys = true;
   };
 
   boot.kernelModules = [ "nct6687" ];
