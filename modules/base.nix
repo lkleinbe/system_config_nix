@@ -133,6 +133,10 @@
   # Jetbrains Mono nerd font
   fonts.packages = with pkgs; [ nerd-fonts.jetbrains-mono ];
 
+  nixpkgs.config.permittedInsecurePackages = [
+    "firefox-esr-140-bin-unwrapped-140.17.0esr"
+  ];
+
   environment.systemPackages = with pkgs; [
     sbctl # this is needed for lanzaboote (secure boot)
     wget
