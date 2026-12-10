@@ -150,14 +150,16 @@ in
 
       set -g allow-passthrough on
 
+      set-hook -g session-created 'run-shell "tmux send-keys -t \"#{session_id}\" \"rust-motd /etc/rust-motd.kdl\" Enter"'
+
     '';
   };
 
   environment.variables.NEW_TMUX_CMD = lib.mkDefault "true";
   #Automaticly go into tmux session
   programs.bash.interactiveShellInit = ''
-    if [[ $- =~ i ]] && [[ -z "$TMUX" ]] && { [[ -n "$SSH_TTY" ]]||[[ "$TERM" == "alacritty" ]]; }; then
-      tmux attach-session -t ssh_tmux || tmux new-session -s ssh_tmux "$NEW_TMUX_CMD; exec $SHELL"
+    if [[ $- =~ i ]] && [[ -z "$TMUX" ]] && [[ -n "$SSH_TTY" ]]; then
+      tmux attach-session -t ssh_tmux || tmux new-session -s ssh_tmux
     fi
   '';
 }

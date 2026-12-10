@@ -1,5 +1,9 @@
 { pkgs, ... }:
 {
+  system.userActivationScripts.rustMotdConfig = ''
+    mkdir -p "$HOME/.config/rust-motd"
+    ln -sfn /etc/rust-motd.kdl "$HOME/.config/rust-motd/config.kdl"
+  '';
   environment.systemPackages = [
     pkgs.rust-motd
     pkgs.figlet
