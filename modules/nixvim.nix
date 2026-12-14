@@ -353,6 +353,7 @@
       guess-indent.enable = true;
       claude-code.enable = true;
       vim-suda.enable = true;
+      grug-far.enable = true;
     };
 
     # https://nix-community.github.io/nixvim/NeovimOptions/index.html?highlight=extraplugins#extraplugins

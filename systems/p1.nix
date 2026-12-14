@@ -115,6 +115,7 @@
 
   # services.udev.packages = [ antsdr-uhd.packages.${pkgs.stdenv.hostPlatform.system}.antsdr-uhd ];
   services.tlp.settings.USB_AUTOSUSPEND = 0;
+  services.fwupd.enable = true;
   networking.firewall.allowedTCPPorts = [
     465
   ];
