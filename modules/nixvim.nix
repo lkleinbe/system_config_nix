@@ -31,6 +31,7 @@
     # NOTE: Configure your own plugins `see https://nix-community.github.io/nixvim/`
     # Add your plugins to ./plugins/custom/plugins and import them below
     ./nixvim_plugins/custom/plugins/comment-box.nix
+    ./nixvim_plugins/custom/plugins/claudecode.nix
     ./nixvim_plugins/custom/plugins/nvim-comment.nix
     ./nixvim_plugins/custom/plugins/luasnip.nix
     ./nixvim_plugins/custom/plugins/neogen.nix
@@ -91,7 +92,7 @@
     #  For more options, you can see `:help option-list`
     # https://nix-community.github.io/nixvim/NeovimOptions/index.html?highlight=globals#opts
     opts = {
-      sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions";
+      sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,localoptions";
       # Show line numbers
       number = true;
       # You can also add relative line numbers, to help with jumping.

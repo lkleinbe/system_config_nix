@@ -151,9 +151,9 @@
     pciutils
     wl-clipboard
     obsidian
-    python314
-    # gnomeExtensions.dash-to-panel
-    # gnomeExtensions.arc-menu
+    python315
+    gnomeExtensions.dash-to-panel
+    gnomeExtensions.arc-menu
     zathura
     vscode-extensions.vadimcn.vscode-lldb
     claude-code
