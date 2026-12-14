@@ -102,13 +102,13 @@
   environment.systemPackages = lib.mkMerge [
     (with pkgs; [
       discord
-      gnuradio
+      # gnuradio #TODO: Reenable this once pyqtgraph and gnuradio are fixed
       spotify
       # bitwarden-desktop
       adwaita-icon-theme
       usbutils
       libqalculate
-      # zotero TODO: reintroduce it once firefox 1.140 is fixed
+      zotero
       teams-for-linux
     ])
   ];

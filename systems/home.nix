@@ -99,7 +99,7 @@
     (with pkgs; [
       godot_4_4
       discord
-      gnuradio
+      # gnuradio #TODO: renable this once pyqtgraph and gnuradio are fixed
       spotify
       beancount
       fava

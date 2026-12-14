@@ -11,18 +11,34 @@
       {
         action = "left";
         key = "<A-h>";
+        mode = [
+          ""
+          "t"
+        ];
       }
       {
         action = "right";
         key = "<A-l>";
+        mode = [
+          ""
+          "t"
+        ];
       }
       {
         action = "up";
         key = "<A-k>";
+        mode = [
+          ""
+          "t"
+        ];
       }
       {
         action = "down";
         key = "<A-j>";
+        mode = [
+          ""
+          "t"
+        ];
       }
     ];
   };
