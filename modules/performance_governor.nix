@@ -1,4 +1,10 @@
-{ config, pkgs, lib, ... }: {
+{
+  config,
+  pkgs,
+  lib,
+  ...
+}:
+{
   boot.kernelParams = [
     "intel_pstate=enable" # intel pstate driver to change gpu frequency
     "intel_idle_max_cstate=1" # intel
@@ -10,7 +16,10 @@
   services.power-profiles-daemon.enable = false;
   services.tlp = {
     enable = true;
-    settings = { CPU_ENERGY_PERF_POLICY_ON_AC = "performance"; };
+    settings = {
+      CPU_ENERGY_PERF_POLICY_ON_AC = "performance";
+      USB_AUTOSUSPEND = 0;
+    };
   };
 
   services.udev.extraRules = ''
