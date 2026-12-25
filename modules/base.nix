@@ -103,6 +103,7 @@
   services.displayManager.gdm.enable = true;
   services.displayManager.gdm.autoSuspend = false;
   services.desktopManager.gnome.enable = true;
+  services.desktopManager.gnome.sessionPath = [ pkgs.gnome-menus ];
 
   # X11 keymap
   services.xserver.xkb = {
@@ -152,8 +153,6 @@
     wl-clipboard
     obsidian
     python315
-    gnomeExtensions.dash-to-panel
-    gnomeExtensions.arc-menu
     zathura
     vscode-extensions.vadimcn.vscode-lldb
     claude-code

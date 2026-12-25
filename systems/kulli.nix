@@ -32,7 +32,9 @@
     "coretemp"
     "it87"
   ];
-  boot.extraModulePackages = with config.boot.kernelPackages; [ it87 ];
+  boot.extraModulePackages = with config.boot.kernelPackages; [
+    (lib.hiPrio it87)
+  ];
   boot.kernelParams = [ "acpi_enforce_resources=lax" ];
 
   i18n.defaultLocale = "de_DE.UTF-8";
@@ -93,6 +95,7 @@
       cifs-utils
       hunspell
       hyphenDicts.de_DE
+      gnome-extension-manager
     ])
   ];
   programs.coolercontrol.enable = true;

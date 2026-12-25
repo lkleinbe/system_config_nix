@@ -9,7 +9,7 @@
   environment.systemPackages = lib.mkMerge [
     (with pkgs; [
       gnomeExtensions.dash-to-panel
-      gnomeExtensions.arc-menu
+      # gnomeExtensions.arc-menu #TODO: renable this once arcmenu gets updated
     ])
   ];
   services.desktopManager.gnome.extraGSettingsOverridePackages = [ pkgs.mutter ];
@@ -20,7 +20,7 @@
           "org/gnome/shell" = {
             enabled-extensions = [
               "dash-to-panel@jderose9.github.com"
-              "arcmenu@arcmenu.com"
+              # "arcmenu@arcmenu.com"#TODO: renable this once arcmenu gets updated and also remove the extension manager
             ];
           };
           "org/gnome/desktop/interface".scaling-factor = lib.gvariant.mkUint32 2;
